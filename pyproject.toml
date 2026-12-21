@@ -1,0 +1,9 @@
+[project]
+name = "townwitch-portfolio"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = []
+description = "Personal portfolio website built with Django showcasing my Python backend development skills and projects."
+authors = [
+    { name = "Spring Silver Bird" }
+]
