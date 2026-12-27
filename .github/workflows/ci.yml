@@ -16,14 +16,8 @@ jobs:
     name: Code quality
     runs-on: ubuntu-latest
     steps:
-      - name: Check runner environment
-        run: uname -a
       - name: Checkout repository
         uses: actions/checkout@v6
-      - name: List project files
-        run: |
-          pwd
-          ls -la
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2
         with:
